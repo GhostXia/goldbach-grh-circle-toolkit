@@ -1,0 +1,14 @@
+{
+  "id": "narrow_mathlib_imports",
+  "kind": "cli",
+  "stage": "verify",
+  "summary": "Offline audit of monolithic `import Mathlib` usage across Tier-1 modules plus `#min_imports`-backed narrowing with compile verification and optional catalog shard sync.",
+  "path": "scripts/narrow_mathlib_imports.py",
+  "argv": [
+    "python",
+    "scripts/narrow_mathlib_imports.py",
+    "audit"
+  ],
+  "requires": "Python 3.10+ (offline audit); Lake/Lean 4.36.0 with Mathlib (for `narrow` subcommand)",
+  "output": "stdout"
+}
