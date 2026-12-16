@@ -1,0 +1,31 @@
+{
+  "id": "ChebyshevPolyPrimeLawKit",
+  "kind": "lean",
+  "stage": "algebra",
+  "summary": "Zero-dependency Lean 4.36.0 toolkit for prime-index Chebyshev polynomials T_p(y) and quotients W_p(y) = T_p(y)/y: proves the uniform prime-factor congruence q = +-1 (mod 4p) for every odd prime p and prime q != p dividing W_p(y) via order-4p Frobenius arithmetic in (Z/qZ)[W]/(W^2-d), exact p-adic valuation v_p(W_p(y)) = 1 when p | y (non-square, non-cube, non-powerful), the mod-8 dichotomy and even-y non-square theorem for p = 3, 5 (mod 8), and unconditional cube-kernel congruence/lower-bound locks for W_p(y) = u^2 v^3.",
+  "path": "lean/GoldbachCircleToolkit/ChebyshevPolyPrimeLawKit.lean",
+  "symbols": [
+    "GoldbachCircleToolkit.ChebyshevPolyPrimeLaw.chebT",
+    "GoldbachCircleToolkit.ChebyshevPolyPrimeLaw.chebW",
+    "GoldbachCircleToolkit.ChebyshevPolyPrimeLaw.chebW_mod8_of_mod8_17",
+    "GoldbachCircleToolkit.ChebyshevPolyPrimeLaw.chebW_even_mod8_of_mod8_35",
+    "GoldbachCircleToolkit.ChebyshevPolyPrimeLaw.chebW_even_not_square_of_mod8_35",
+    "GoldbachCircleToolkit.ChebyshevPolyPrimeLaw.chebW_mod_p",
+    "GoldbachCircleToolkit.ChebyshevPolyPrimeLaw.chebW_p_dvd_iff",
+    "GoldbachCircleToolkit.ChebyshevPolyPrimeLaw.chebW_exact_vp_one",
+    "GoldbachCircleToolkit.ChebyshevPolyPrimeLaw.chebW_gcd_y",
+    "GoldbachCircleToolkit.ChebyshevPolyPrimeLaw.chebW_not_square_of_p_dvd",
+    "GoldbachCircleToolkit.ChebyshevPolyPrimeLaw.chebW_not_cube_of_p_dvd",
+    "GoldbachCircleToolkit.ChebyshevPolyPrimeLaw.chebW_not_powerful_of_p_dvd",
+    "GoldbachCircleToolkit.ChebyshevPolyPrimeLaw.chebW_prime_factor_mod4p",
+    "GoldbachCircleToolkit.ChebyshevPolyPrimeLaw.chebW_cube_kernel_prime_law",
+    "GoldbachCircleToolkit.ChebyshevPolyPrimeLaw.chebW_cube_kernel_mod8p_of_mod8_17",
+    "GoldbachCircleToolkit.ChebyshevPolyPrimeLaw.chebW_even_cube_kernel_lower_bound_of_mod8_35"
+  ],
+  "references": [
+    "lean/Examples/ChebyshevPolyPrimeLawKitDemo.lean",
+    "docs/attribution.d/ChebyshevPolyPrimeLawKit.md"
+  ],
+  "import": "GoldbachCircleToolkit.ChebyshevPolyPrimeLawKit",
+  "imports": []
+}
